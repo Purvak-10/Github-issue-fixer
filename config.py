@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     github_app_installation_id: int = Field(default=0, validation_alias="GITHUB_APP_INSTALLATION_ID")
     github_app_private_key_path: str = Field(default="", validation_alias="GITHUB_APP_PRIVATE_KEY_PATH")
 
-    ollama_model: str = Field(default="llama3.2:1b", validation_alias="OLLAMA_MODEL")
+    ollama_model: str = Field(default="qwen2.5:7b", validation_alias="OLLAMA_MODEL")
     ollama_base_url: str = Field(default="http://localhost:11434", validation_alias="OLLAMA_BASE_URL")
     ollama_request_timeout_seconds: int = Field(
         default=300,
