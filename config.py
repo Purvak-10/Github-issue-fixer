@@ -20,6 +20,10 @@ class Settings(BaseSettings):
 
     ollama_model: str = Field(default="llama3.2:1b", validation_alias="OLLAMA_MODEL")
     ollama_base_url: str = Field(default="http://localhost:11434", validation_alias="OLLAMA_BASE_URL")
+    ollama_request_timeout_seconds: int = Field(
+        default=300,
+        validation_alias="OLLAMA_REQUEST_TIMEOUT_SECONDS",
+    )
 
     workspace_dir: str = Field(default="./workspace", validation_alias="WORKSPACE_DIR")
     git_user_name: str = Field(default="github-issue-fixer", validation_alias="GIT_USER_NAME")
